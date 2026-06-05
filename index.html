@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AFM Osizweni Assembly church website with worship services, ministries, sermons, events, news, and contact details.">
+  <title>AFM Osizweni Assembly | Home</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3">
+      <a class="flex items-center gap-3" href="index.html">
+        <img class="h-12 w-12" src="assets/church-logo.svg" alt="AFM Osizweni Assembly logo">
+        <span><strong class="block text-base" data-church-name></strong><small class="block text-xs font-bold text-teal-700" data-church-tagline></small></span>
+      </a>
+      <button data-collapse-toggle="nav-menu" type="button" class="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-slate-300 text-slate-700 md:hidden" aria-controls="nav-menu" aria-expanded="false">
+        <span class="sr-only">Open menu</span>
+        <svg class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 5h14v2H3V5zm0 4h14v2H3V9zm0 4h14v2H3v-2z" clip-rule="evenodd"/></svg>
+      </button>
+      <div class="hidden w-full md:block md:w-auto" id="nav-menu">
+        <div class="mt-4 flex flex-col gap-4 md:mt-0 md:flex-row md:items-center">
+          <a class="nav-link" data-nav="home" href="index.html">Home</a>
+          <a class="nav-link" data-nav="about" href="about.html">About Us</a>
+          <a class="nav-link" data-nav="ministries" href="ministries.html">Ministries</a>
+          <a class="nav-link" data-nav="sermons" href="sermons.html">Sermons</a>
+          <a class="nav-link" data-nav="events" href="events.html">Events</a>
+          <a class="nav-link" data-nav="contact" href="contact.html">Contact</a>
+          <a class="rounded-lg bg-teal-700 px-4 py-2 text-sm font-bold text-white hover:bg-teal-800" href="cms.html">CMS</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="relative min-h-[620px] overflow-hidden">
+      <img class="hero-slide absolute inset-0 h-full w-full object-cover" src="assets/hero-worship.svg" alt="Congregation worship illustration">
+      <img class="hero-slide absolute inset-0 h-full w-full object-cover" src="assets/hero-community.svg" alt="Church community outreach illustration">
+      <img class="hero-slide absolute inset-0 h-full w-full object-cover" src="assets/hero-youth.svg" alt="Youth ministry illustration">
+      <div class="absolute inset-0 bg-gradient-to-r from-slate-950/70 via-slate-900/35 to-transparent"></div>
+      <div class="relative mx-auto flex min-h-[620px] max-w-7xl items-center px-4 py-16">
+        <div class="max-w-3xl text-white">
+          <p class="text-sm font-black uppercase tracking-wide text-amber-300">Welcome to AFM Osizweni Assembly</p>
+          <h1 class="mt-4 text-4xl font-black leading-tight sm:text-6xl">A Place of Hope, Worship, and Transformation</h1>
+          <p class="mt-5 max-w-2xl text-lg leading-8 text-white/90" data-welcome></p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a class="rounded-lg bg-amber-500 px-5 py-3 font-black text-slate-950 hover:bg-amber-400" href="contact.html">Join Us This Sunday</a>
+            <a class="rounded-lg border border-white/70 px-5 py-3 font-black text-white hover:bg-white hover:text-slate-950" href="events.html">Upcoming Events</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band py-14">
+      <div class="mx-auto max-w-7xl px-4">
+        <div class="grid gap-4 md:grid-cols-3" data-quick-links></div>
+      </div>
+    </section>
+
+    <section class="py-16">
+      <div class="mx-auto grid max-w-7xl gap-8 px-4 lg:grid-cols-[1fr_.9fr]">
+        <div>
+          <p class="text-sm font-black uppercase tracking-wide text-teal-700">Upcoming Events</p>
+          <h2 class="mt-2 text-3xl font-black">Gather, pray, serve, and grow together</h2>
+          <div class="mt-6 grid gap-4" data-events-preview></div>
+        </div>
+        <div>
+          <p class="text-sm font-black uppercase tracking-wide text-amber-700">Stories & News</p>
+          <h2 class="mt-2 text-3xl font-black">Life in the assembly</h2>
+          <div class="mt-6 grid gap-4" data-news-preview></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-slate-950 py-8 text-white">
+    <div class="mx-auto flex max-w-7xl flex-col gap-3 px-4 sm:flex-row sm:items-center sm:justify-between">
+      <p class="font-bold">&copy; <span data-year></span> <span data-church-name></span></p>
+      <p class="text-sm text-slate-300">Built for worship, ministry, and community connection.</p>
+    </div>
+  </footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.5.2/flowbite.min.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
